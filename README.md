@@ -26,7 +26,7 @@ A "Choose Your Own Adventure" AI visual novel built with **Streamlit**, **Google
 
 ### 1. Clone the repo
 ```bash
-git clone https://github.com/<your-username>/choose-your-adventure-ai.git
+git clone https://github.com/Aiman2027/choose-your-adventure-ai.git
 cd choose-your-adventure-ai
 ```
 
